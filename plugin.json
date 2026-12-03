@@ -1,0 +1,10 @@
+{
+    "id": "com.scaleupconsulting.details",
+    "name": "Details",
+    "description": "Renders <details> and <summary> blocks as folded sections in posts of type custom_details.",
+    "version": "0.1.0",
+    "min_server_version": "12.0.0",
+    "webapp": {
+        "bundle_path": "webapp/dist/main.js"
+    }
+}

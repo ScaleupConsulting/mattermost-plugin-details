@@ -1,0 +1,23 @@
+/* Mattermost's stylesheet drops list markers, so the open and closed marks are drawn here. */
+.mm-details > summary {
+    cursor: pointer;
+    display: block;
+    list-style: none;
+}
+
+.mm-details > summary::-webkit-details-marker {
+    display: none;
+}
+
+.mm-details > summary::before {
+    content: '\25B8\00A0';
+}
+
+.mm-details[open] > summary::before {
+    content: '\25BE\00A0';
+}
+
+.mm-details > summary p,
+.mm-details > summary div {
+    display: inline;
+}

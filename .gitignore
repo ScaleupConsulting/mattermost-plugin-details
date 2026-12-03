@@ -1,0 +1,21 @@
+bin/
+dist/
+node_modules/
+webapp/dist/
+.browser-profile/
+coverage/
+coverage.txt
+
+# Mac
+.DS_Store
+
+# Jetbrains
+.idea/
+
+# VS Code
+.vscode
+
+# e2e run output
+e2e/out/
+e2e/out/
+webapp/junit.xml
