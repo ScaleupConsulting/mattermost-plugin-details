@@ -5,6 +5,6 @@
     "e2e": "./setup.sh && node drive.js out && node burn.js out out/details-e2e.mp4"
   },
   "devDependencies": {
-    "playwright": "1.57.0"
+    "playwright": "1.65.1"
   }
 }
